@@ -1,0 +1,5 @@
+charge_quartile,min_charge,max_charge,customers,churn_rate_pct
+1,18.25,35.5,1761,11.24
+2,35.5,70.35,1761,24.65
+3,70.35,89.85,1761,37.42
+4,89.85,118.75,1760,32.84

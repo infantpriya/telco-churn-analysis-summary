@@ -1,0 +1,6 @@
+rnk,dimension,segment,customers,churned,churn_rate_pct
+1,PaymentMethod,Electronic check,2365,1071,45.29
+2,Contract,Month-to-month,3875,1655,42.71
+3,InternetService,Fiber optic,3096,1297,41.89
+4,OnlineSecurity,No,3498,1461,41.77
+5,TechSupport,No,3473,1446,41.64
