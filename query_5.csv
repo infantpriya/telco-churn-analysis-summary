@@ -1,0 +1,4 @@
+Contract,PaymentMethod,customers,churned,churn_rate_pct
+Month-to-month,Electronic check,1850,994,53.73
+One year,Electronic check,347,64,18.44
+Two year,Electronic check,168,13,7.74
